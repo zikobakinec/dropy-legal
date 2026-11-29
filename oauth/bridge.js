@@ -22,17 +22,46 @@
   var spinner = document.getElementById("spinner");
   var back = document.getElementById("back");
 
+  // Azerbaijani only when the phone itself is in Azerbaijani; English
+  // otherwise (Meta App Review watches this page in an English screencast).
+  var name = platform === "facebook" ? "Facebook" : "Instagram";
+  var az = /^az/i.test(navigator.language || "");
+  var text = az
+    ? {
+        heading: "Dropy tətbiqinə qayıdırsınız…",
+        message: name + " qoşulması tamamlanır, bir neçə saniyə gözləyin.",
+        back: "Tətbiqə qayıt",
+        directHeading: "Bu səhifə birbaşa açılmır",
+        directMessage: "Dropy tətbiqində mağazanızı Instagram və ya Facebook-a qoşanda avtomatik bura yönləndirilirsiniz.",
+        cancelHeading: "Qoşulma ləğv edildi",
+        cancelMessage: "Tətbiqə qayıdıb yenidən cəhd edə bilərsiniz.",
+      }
+    : {
+        heading: "Returning to the Dropy.az app…",
+        message: "Finishing the " + name + " connection, please wait a few seconds.",
+        back: "Back to the app",
+        directHeading: "This page can't be opened directly",
+        directMessage: "You are sent here automatically when you connect your store to Instagram or Facebook in the Dropy.az app.",
+        cancelHeading: "Connection cancelled",
+        cancelMessage: "Go back to the app and try again.",
+      };
+  document.documentElement.lang = az ? "az" : "en";
+  document.title = "Dropy.az — " + name;
+  heading.textContent = text.heading;
+  message.textContent = text.message;
+  back.textContent = text.back;
+
   if (!forwarded.has("code") && !forwarded.has("error")) {
     spinner.hidden = true;
-    heading.textContent = "Bu səhifə birbaşa açılmır";
-    message.textContent = "Dropy tətbiqində mağazanızı Instagram və ya Facebook-a qoşanda avtomatik bura yönləndirilirsiniz.";
+    heading.textContent = text.directHeading;
+    message.textContent = text.directMessage;
     return;
   }
 
   if (forwarded.has("error")) {
     spinner.hidden = true;
-    heading.textContent = "Qoşulma ləğv edildi";
-    message.textContent = "Tətbiqə qayıdıb yenidən cəhd edə bilərsiniz.";
+    heading.textContent = text.cancelHeading;
+    message.textContent = text.cancelMessage;
     errorBox.textContent = forwarded.get("error_description") || forwarded.get("error");
     errorBox.hidden = false;
   }
