@@ -22,7 +22,7 @@
 
     <div data-lang-content="az">
       <h1>Qaydalar və Məxfilik</h1>
-      <p class="updated">Son yenilənmə tarixi: 15 Dekabr 2026 • Versiya 0.4.0</p>
+      <p class="updated">Son yenilənmə tarixi: 22 Dekabr 2026 • Versiya 0.5.0</p>
 
       <div class="statement">
         <h2>Müstəqil Aqreqator Bəyanatı</h2>
@@ -50,13 +50,17 @@
         <h2>1. Hansı məlumatı topluyuruq</h2>
         <p>Tətbiqə baxmaq üçün hesab tələb olunmur. Aşağıdakı məlumat yalnız müvafiq funksiyadan istifadə etdikdə yaranır:</p>
         <ul>
-          <li><strong>Hesab:</strong> daxil olduqda e-poçt ünvanınız (birdəfəlik kodla, şifrəsiz), istəsəniz adınız, şəhəriniz və profil şəkliniz.</li>
-          <li><strong>Seçimləriniz:</strong> yadda saxladığınız kampaniyalar, izlədiyiniz mağazalar, bildirişləriniz və bildiriş tənzimləmələriniz (ayrılmış kateqoriyalar, sakit saatlar).</li>
+          <li><strong>Hesab:</strong> daxil olduqda e-poçt ünvanınız (birdəfəlik kodla, Google və ya Apple ilə, şifrəsiz), Google və ya Apple-ın bizə verdiyi ad, istəsəniz şəhəriniz və profil şəkliniz.</li>
+          <li><strong>Seçimləriniz:</strong> yadda saxladığınız kampaniyalar, izlədiyiniz mağazalar, bildirişləriniz və bildiriş tənzimləmələriniz (ayrılmış kateqoriyalar, sakit saatlar), qiymət və söz alarmlarınız.</li>
           <li><strong>Bildirişlər:</strong> bildiriş icazəsi verdikdə cihazınızın push tokeni (Expo xidməti vasitəsilə çatdırılır).</li>
           <li><strong>Şikayət və bloklama:</strong> kampaniyaya göndərdiyiniz şikayətin səbəbi və mətni. Bloklanmış mağazaların siyahısı yalnız cihazınızda saxlanılır.</li>
-          <li><strong>Satıcılar üçün:</strong> mağazanın adı, təsviri, əlaqə telefonu, vebsayt ünvanı, loqosu, kampaniya şəkilləri və mətnləri. İstəsəniz Instagram və ya Facebook səhifənizi bağlayırsınız (bax: bölmə 7).</li>
-          <li><strong>Axtarışlar:</strong> axtarış sözləri istifadəçi ilə əlaqələndirilmədən saxlanılır (məsələn, populyar axtarışları göstərmək üçün).</li>
-          <li><strong>Texniki məlumat və reklam:</strong> reklam identifikatoru, təxmini məkan (IP ünvanından), tətbiqdaxili qarşılıqlı əlaqə və diaqnostika — bunları Google AdMob reklam göstərmək üçün toplayır (bölmə 5). Xəta hesabatları (çökmə) üçün Sentry istifadə oluna bilər.</li>
+          <li><strong>Satıcılar üçün:</strong> mağazanın adı, təsviri, əlaqə telefonu (WhatsApp kodu ilə təsdiqlənir), vebsayt ünvanı, loqosu, kampaniya şəkilləri və mətnləri, bizimlə yazışmanız. İstəsəniz Instagram və ya Facebook səhifənizi bağlayırsınız (bax: bölmə 7).</li>
+          <li><strong>Cihazın nömrəsi və anonim istifadə sayğacı:</strong> tətbiq ilk açılanda cihaza təsadüfi nömrə verir. Hesabsız istifadədə seçimləriniz (alarmlar, izlədikləriniz, bildirişlər) bu nömrəyə bağlanır. Gündə bir dəfə tətbiqin açıldığını, həmçinin hansı ekran və düymələrdən istifadə olunduğunu sayırıq; sayğac hesabınızla, adınızla və ya reklam identifikatoru ilə bağlanmır. dropy.az saytı da eyni sayğacla sayılır: baxılan səhifə, mağazaya və tətbiqi yükləməyə keçid. Bunun üçün saytda kuki (cookie) və cihaz nömrəsi istifadə olunmur.</li>
+          <li><strong>Dəvət və çəkiliş:</strong> dəvət kodunuz, onunla gələn cihazların təsadüfi nömrəsi və təkrar quraşdırmanı tanımaq üçün cihazın şifrələnmiş izi. Çəkilişdə hesabınız və şanslarınızın sayı, qalibin isə adı, e-poçtu və telefonu saxlanılır (hədiyyənin verildiyini sübut etmək üçün, ən çoxu 1 il).</li>
+          <li><strong>Klub:</strong> paylaşdığınız mətn, şəkil, qiymət və şərhlər adınızla birlikdə <strong>hamıya görünür</strong>.</li>
+          <li><strong>Ailə siyahısı:</strong> ortaq alış-veriş siyahısındakı məhsullar. Siyahını linki olan hər kəs görə və dəyişə bilər.</li>
+          <li><strong>Axtarışlar:</strong> axtarış sözləri istifadəçi ilə əlaqələndirilmədən saxlanılır (məsələn, populyar axtarışları göstərmək üçün). Uyğun nəticə tapmaq üçün söz Google Gemini xidmətinə göndərilə bilər (bölmə 6).</li>
+          <li><strong>Texniki məlumat və reklam:</strong> reklam identifikatoru, təxmini məkan (IP ünvanından), tətbiqdaxili qarşılıqlı əlaqə və diaqnostika — bunları Google AdMob reklam göstərmək üçün toplayır (bölmə 5). Tətbiqi açmağınızı, baxdığınız və saxladığınız endirimi Meta alır (bölmə 5). Xəta hesabatları (çökmə) Sentry xidmətinə ad, e-poçt və telefon çıxarılaraq göndərilir.</li>
         </ul>
         <p>Məlumatlarınızı satmırıq.</p>
       </section>
@@ -74,8 +78,14 @@
           <li><strong>Expo</strong> — push bildirişlərin çatdırılması.</li>
           <li><strong>Google AdMob</strong> — reklamlar (bölmə 5).</li>
           <li><strong>Anthropic</strong> — yüklədiyiniz şəkil və mətnlərin avtomatik yoxlanılması (bölmə 6).</li>
-          <li><strong>Sentry</strong> — çökmə və xəta hesabatları (aktiv olduqda).</li>
-          <li><strong>Meta (Instagram / Facebook)</strong> — yalnız satıcı öz hesabını bağladıqda (bölmə 7).</li>
+          <li><strong>Google Gemini</strong> — axtarış sözünün mənasına görə nəticə tapmaq (bölmə 6).</li>
+          <li><strong>Meta (Facebook / Instagram)</strong> — öz reklamlarımızın nəticəsini ölçmək (bölmə 5); satıcı öz hesabını bağladıqda isə onun paylaşımlarını oxumaq (bölmə 7).</li>
+          <li><strong>Google və Apple</strong> — bu hesablarla daxil olduqda sizi tanımaq.</li>
+          <li><strong>Sentry</strong> — çökmə və xəta hesabatları.</li>
+          <li><strong>Cloudflare</strong> və <strong>images.weserv.nl</strong> — məlumatın və kiçildilmiş şəkillərin sürətli çatdırılması (IP ünvanınızı görürlər).</li>
+          <li><strong>WhatsApp</strong> — yalnız satıcının nömrəsini kodla təsdiqləmək.</li>
+          <li><strong>Telegram</strong> — yeni mağaza müraciəti və mağazanın bizə yazdığı mesaj komandamızın iş söhbətinə düşür.</li>
+          <li><strong>GitHub</strong> — verilənlər bazasının şifrələnmiş ehtiyat nüsxəsi (yalnız bizim açarımızla açılır, 35 gün saxlanılır).</li>
         </ul>
       </section>
 
@@ -90,11 +100,13 @@
         <h2>5. Reklam</h2>
         <p>Reklamlar Google AdMob vasitəsilə göstərilir. AdMob reklam identifikatorundan, təxmini məkandan, tətbiqdaxili qarşılıqlı əlaqədən və diaqnostika məlumatından reklamları göstərmək, fərdiləşdirmək və saxtakarlığın qarşısını almaq üçün istifadə edə bilər. Daha ətraflı: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Məxfilik Siyasəti</a>.</p>
         <p>iOS cihazlarda izləmə üçün sizdən ayrıca icazə soruşulur; imtina etsəniz reklam identifikatoru istifadə olunmur. Android-də reklam identifikatorunu cihazın ayarlarından (Google → Reklamlar) sıfırlaya və ya fərdiləşdirməni söndürə bilərsiniz. Sponsorlu məzmun "Reklam / Sponsor" nişanı ilə qeyd olunur.</p>
+        <p><strong>Meta (Facebook) ölçməsi:</strong> tətbiqdə Meta-nın proqram modulu var. O, tətbiqin quraşdırılması və açılması, baxdığınız və saxladığınız endirimin nömrəsi barədə məlumatı Meta-ya göndərir. Reklam identifikatoru iOS-da yalnız izləmə icazəsi verdikdə, Android-də isə söndürməyincə göndərilir: <strong>Profil → Qaydalar və Məxfilik → «Reklam identifikatoru Meta-ya göndərilsin»</strong>. Bununla yalnız öz reklamlarımızın işlədiyini yoxlayırıq. Ətraflı: <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Məxfilik Siyasəti</a>.</p>
       </section>
 
       <section id="ai">
-        <h2>6. Süni intellekt vasitəsilə yoxlama</h2>
+        <h2>6. Süni intellekt: yoxlama və axtarış</h2>
         <p>Satıcı və profil məzmununu uyğunsuz (çılpaqlıq, zorakılıq, nifrət və s.) materiallardan qorumaq üçün yüklədiyiniz <strong>şəkillər</strong> (profil şəkli, mağaza loqosu, kampaniya şəkli) və <strong>mətnlər</strong> (mağaza və kampaniya adı və təsviri) dərc olunmazdan əvvəl <strong>Anthropic</strong> şirkətinin süni intellekt xidmətinə göndərilir və yalnız yoxlama məqsədilə işlənir. Bunun üçün tətbiq ilk dəfə sizdən razılıq istəyir; razılıq verməsəniz heç nə göndərilmir və yükləmə həyata keçirilmir. Anthropic-in siyasəti: <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">anthropic.com/privacy</a>. Yoxlamadan keçən satıcı elanları əlavə olaraq əl ilə təsdiqlənir.</p>
+        <p><strong>Axtarış:</strong> yazdığınız sözə uyğun nəticə tapmaq üçün o, <strong>Google Gemini</strong> xidmətinə göndərilə bilər. Sözlə birlikdə adınız, hesabınız və cihazınızın nömrəsi göndərilmir. Axtarış sahəsinə şəxsi məlumat yazmayın.</p>
       </section>
 
       <section id="meta">
@@ -104,7 +116,7 @@
 
       <section id="silme">
         <h2>8. Məlumatların silinməsi və hüquqlarınız</h2>
-        <p>Hesabınızı tətbiq daxilindən <strong>Profil → Hesabı sil</strong> yolu ilə dərhal və həmişəlik silə bilərsiniz. Silinənlər: hesab, profil, yadda saxlananlar, izlədikləriniz, bildirişlər, push token, göndərdiyiniz şikayətlər; satıcılar üçün həmçinin mağaza, onun elanları, yüklədiyiniz şəkillər və Instagram/Facebook bağlantısı. Tətbiqə girişiniz yoxdursa, hesabın e-poçt ünvanından <a href="mailto:support@dropy.az">support@dropy.az</a> ünvanına yazın. Ətraflı: <a href="/hesabi-sil/">Hesabı silmə səhifəsi</a>.</p>
+        <p>Hesabınızı tətbiq daxilindən <strong>Profil → Hesabı sil</strong> yolu ilə dərhal və həmişəlik silə bilərsiniz. Silinənlər: hesab, profil, yadda saxlananlar, izlədikləriniz, bildirişlər, push token, göndərdiyiniz şikayətlər; Klubdakı paylaşım və şərhləriniz. Satıcılar üçün: Instagram/Facebook bağlantısı və telefon dərhal silinir; mağaza, onun elanları və şəkilləri dərhal gizlədilir və 30 gün ərzində həmişəlik silinir. Şifrələnmiş ehtiyat nüsxələrdə məlumat daha 35 günədək qala bilər. Çəkiliş qalibinin adı və əlaqəsi ən çoxu 1 il saxlanılır. Tətbiqə girişiniz yoxdursa, hesabın e-poçt ünvanından <a href="mailto:support@dropy.az">support@dropy.az</a> ünvanına yazın. Ətraflı: <a href="/hesabi-sil/">Hesabı silmə səhifəsi</a>.</p>
         <p>Tətbiq olunan qanunvericiliyə uyğun olaraq məlumatınıza giriş, düzəliş, silmə və işlənməyə etiraz hüququnuz var. Müraciətlərə ən geci 30 gün ərzində cavab veririk.</p>
         <p>Tətbiq 13 yaşdan kiçik uşaqlar üçün nəzərdə tutulmayıb və onlardan bilərəkdən məlumat toplamırıq.</p>
       </section>
@@ -124,7 +136,7 @@
 
     <div data-lang-content="en" hidden>
       <h1>Terms &amp; Privacy</h1>
-      <p class="updated">Last updated: December 15, 2026 • Version 0.4.0</p>
+      <p class="updated">Last updated: December 22, 2026 • Version 0.5.0</p>
 
       <div class="statement">
         <h2>Independent Aggregator Statement</h2>
@@ -152,13 +164,17 @@
         <h2>1. Data we collect</h2>
         <p>No account is needed to browse. The data below is created only when you use the matching feature:</p>
         <ul>
-          <li><strong>Account:</strong> your email address when you sign in (one-time code, no password), and optionally your name, city and profile photo.</li>
-          <li><strong>Your choices:</strong> campaigns you save, stores you follow, your notifications and notification settings (categories, quiet hours).</li>
+          <li><strong>Account:</strong> your email address when you sign in (one-time code, Google or Apple, no password), the name Google or Apple gives us, and optionally your city and profile photo.</li>
+          <li><strong>Your choices:</strong> campaigns you save, stores you follow, your notifications and notification settings (categories, quiet hours), your price and keyword alerts.</li>
           <li><strong>Notifications:</strong> your device push token if you allow notifications (delivered through the Expo service).</li>
           <li><strong>Reports and blocking:</strong> the reason and text of a report you send about a campaign. The list of stores you hide is kept only on your device.</li>
-          <li><strong>For sellers:</strong> store name, description, contact phone, website, logo, campaign photos and texts. You may optionally connect your Instagram or Facebook page (see section 7).</li>
-          <li><strong>Searches:</strong> search terms are stored without being linked to you (for example, to show popular searches).</li>
-          <li><strong>Technical data and ads:</strong> advertising identifier, approximate location (from IP address), in-app interactions and diagnostics — collected by Google AdMob to serve ads (section 5). Sentry may be used for crash reports.</li>
+          <li><strong>For sellers:</strong> store name, description, contact phone (confirmed with a WhatsApp code), website, logo, campaign photos and texts, and your messages with us. You may optionally connect your Instagram or Facebook page (see section 7).</li>
+          <li><strong>Device number and anonymous usage count:</strong> when first opened, the app gives the device a random number. Without an account your choices (alerts, follows, notifications) are tied to that number. We count once a day that the app was opened, and which screens and buttons are used; the count is not linked to your account, name or advertising identifier. The website dropy.az is counted the same way: pages viewed, links followed to a shop or to download the app. It uses no cookie and no device number for this.</li>
+          <li><strong>Invitations and the draw:</strong> your invite code, the random numbers of the devices that came with it, and an encrypted fingerprint of the device to recognise a repeated install. For the draw we keep your account and number of chances; for the winner also the name, email and phone (as proof that the gift was given, for at most 1 year).</li>
+          <li><strong>Club:</strong> the text, photo, price and comments you share are <strong>visible to everyone</strong> together with your name.</li>
+          <li><strong>Family list:</strong> the products on a shared shopping list. Anyone who has its link can see and change it.</li>
+          <li><strong>Searches:</strong> search terms are stored without being linked to you (for example, to show popular searches). To find matching results a term may be sent to Google Gemini (section 6).</li>
+          <li><strong>Technical data and ads:</strong> advertising identifier, approximate location (from IP address), in-app interactions and diagnostics — collected by Google AdMob to serve ads (section 5). Meta receives that you opened the app and which deals you viewed and saved (section 5). Crash reports go to Sentry with names, emails and phone numbers removed.</li>
         </ul>
         <p>We do not sell your data.</p>
       </section>
@@ -176,8 +192,14 @@
           <li><strong>Expo</strong> — push notification delivery.</li>
           <li><strong>Google AdMob</strong> — ads (section 5).</li>
           <li><strong>Anthropic</strong> — automated review of images and text you upload (section 6).</li>
-          <li><strong>Sentry</strong> — crash and error reports (when enabled).</li>
-          <li><strong>Meta (Instagram / Facebook)</strong> — only when a seller connects their account (section 7).</li>
+          <li><strong>Google Gemini</strong> — finding results by the meaning of a search term (section 6).</li>
+          <li><strong>Meta (Facebook / Instagram)</strong> — measuring the results of our own ads (section 5); and, when a seller connects their account, reading its posts (section 7).</li>
+          <li><strong>Google and Apple</strong> — recognising you when you sign in with those accounts.</li>
+          <li><strong>Sentry</strong> — crash and error reports.</li>
+          <li><strong>Cloudflare</strong> and <strong>images.weserv.nl</strong> — fast delivery of data and of resized images (they see your IP address).</li>
+          <li><strong>WhatsApp</strong> — only to confirm a seller's number with a code.</li>
+          <li><strong>Telegram</strong> — a new store application and a store's message to us reach our team's work chat.</li>
+          <li><strong>GitHub</strong> — an encrypted backup of the database (opens only with our key, kept for 35 days).</li>
         </ul>
       </section>
 
@@ -192,11 +214,13 @@
         <h2>5. Advertising</h2>
         <p>Ads are served through Google AdMob. AdMob may use the advertising identifier, approximate location, in-app interactions and diagnostics to serve and personalize ads and to prevent fraud. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
         <p>On iOS we ask for your separate permission to track; if you decline, the advertising identifier is not used. On Android you can reset your advertising ID or turn off personalization in device settings (Google → Ads). Sponsored content is marked with an "Ad / Sponsor" badge.</p>
+        <p><strong>Measurement by Meta (Facebook):</strong> the app contains Meta's software module. It tells Meta that the app was installed and opened, and the number of a deal you viewed or saved. The advertising identifier is sent on iOS only if you allow tracking, and on Android unless you switch it off: <strong>Profile → Terms &amp; Privacy → “Send the advertising ID to Meta”</strong>. We use this only to check whether our own ads work. See the <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Privacy Policy</a>.</p>
       </section>
 
       <section id="ai-en">
-        <h2>6. AI review of uploads</h2>
+        <h2>6. AI: review and search</h2>
         <p>To keep seller and profile content free of inappropriate material (nudity, violence, hate and similar), the <strong>images</strong> (profile photo, store logo, campaign photo) and <strong>text</strong> (store and campaign names and descriptions) you upload are sent to <strong>Anthropic</strong>'s AI service before publishing and processed only for that review. The app asks for your consent the first time; if you decline, nothing is sent and the upload does not go ahead. Anthropic's policy: <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">anthropic.com/privacy</a>. Seller listings that pass are also approved manually.</p>
+        <p><strong>Search:</strong> to find results that match what you type, the term may be sent to <strong>Google Gemini</strong>. Your name, account and device number are not sent with it. Please do not type personal data into the search box.</p>
       </section>
 
       <section>
@@ -206,7 +230,7 @@
 
       <section id="silme-en">
         <h2>8. Deletion and your rights</h2>
-        <p>You can delete your account immediately and permanently in the app: <strong>Profile → Delete account</strong>. This deletes your account, profile, saved items, follows, notifications, push token and reports you sent; for sellers also the store, its listings, uploaded photos and the Instagram/Facebook connection. If you cannot access the app, email <a href="mailto:support@dropy.az">support@dropy.az</a> from the account's email address. Details: <a href="/hesabi-sil/">account deletion page</a>.</p>
+        <p>You can delete your account immediately and permanently in the app: <strong>Profile → Delete account</strong>. This deletes your account, profile, saved items, follows, notifications, push token and reports you sent; and your Club posts and comments. For sellers: the Instagram/Facebook connection and phone number are deleted at once; the store, its listings and photos are hidden at once and permanently deleted within 30 days. Encrypted backups may hold the data for up to 35 more days. The name and contact of a draw winner are kept for at most 1 year. If you cannot access the app, email <a href="mailto:support@dropy.az">support@dropy.az</a> from the account's email address. Details: <a href="/hesabi-sil/">account deletion page</a>.</p>
         <p>Under applicable law you have the right to access, correct and delete your data and to object to its processing. We reply to requests within 30 days at most.</p>
         <p>The app is not intended for children under 13 and we do not knowingly collect their data.</p>
       </section>
